@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "STS-.YYYY.-.#####",
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_student_info",
+  "student",
+  "student_name",
+  "program",
+  "academic_year",
+  "term_name",
+  "column_break_1",
+  "total_credits_registered",
+  "total_credits_earned",
+  "term_gpa",
+  "section_program_summary",
+  "cumulative_credits_earned",
+  "cgpa",
+  "graduation_status",
+  "section_metadata",
+  "last_updated"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_student_info",
+   "fieldtype": "Section Break",
+   "label": "Student Information"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Student",
+   "options": "Student Master",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "student.first_name",
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Student Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Program",
+   "options": "Program",
+   "reqd": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Academic Year",
+   "options": "Academic Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "term_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Term Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_credits_registered",
+   "fieldtype": "Int",
+   "label": "Total Credits Registered",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_credits_earned",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Total Credits Earned",
+   "read_only": 1
+  },
+  {
+   "fieldname": "term_gpa",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Term GPA",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_program_summary",
+   "fieldtype": "Section Break",
+   "label": "Program Summary"
+  },
+  {
+   "fieldname": "cumulative_credits_earned",
+   "fieldtype": "Int",
+   "label": "Cumulative Credits Earned",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cgpa",
+   "fieldtype": "Float",
+   "label": "CGPA",
+   "read_only": 1
+  },
+  {
+   "fieldname": "graduation_status",
+   "fieldtype": "Select",
+   "label": "Graduation Status",
+   "options": "\nIn Progress\nCompleted\nPending Clearance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_metadata",
+   "fieldtype": "Section Break",
+   "label": "Metadata"
+  },
+  {
+   "fieldname": "last_updated",
+   "fieldtype": "Datetime",
+   "label": "Last Updated",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2025-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "Student Term Summary",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

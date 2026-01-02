@@ -1,0 +1,114 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"header_exam_mgmt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Examination Management</span>\", \"col\": 12}}, {\"id\": \"card_pending\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Exams\", \"col\": 4}}, {\"id\": \"card_scheduled\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Scheduled Exams\", \"col\": 4}}, {\"id\": \"card_completed\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Completed Exams\", \"col\": 4}}, {\"id\": \"shortcut_exam\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Examinations\", \"col\": 3}}, {\"id\": \"shortcut_schedule\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Exam Schedule\", \"col\": 3}}, {\"id\": \"shortcut_candidates\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Exam Candidates\", \"col\": 3}}, {\"id\": \"header_eligibility\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Eligibility & Registration</span>\", \"col\": 12}}, {\"id\": \"shortcut_eligibility\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Check Eligibility\", \"col\": 3}}, {\"id\": \"shortcut_attendance\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Exam Attendance\", \"col\": 3}}, {\"id\": \"header_results\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Results</span>\", \"col\": 12}}, {\"id\": \"shortcut_results\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Exam Results\", \"col\": 3}}, {\"id\": \"shortcut_grade_upload\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Grade Upload\", \"col\": 3}}, {\"id\": \"shortcut_approval\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Result Approval\", \"col\": 3}}]",
+ "creation": "2025-01-01 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "checklist",
+ "idx": 0,
+ "indicator_color": "red",
+ "is_hidden": 0,
+ "label": "Examinations",
+ "links": [],
+ "modified": "2026-01-02 09:04:37.048460",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "Examinations",
+ "number_cards": [
+  {
+   "label": "Pending Exams",
+   "number_card_name": "Pending Exams"
+  },
+  {
+   "label": "Scheduled Exams",
+   "number_card_name": "Scheduled Exams"
+  },
+  {
+   "label": "Completed Exams",
+   "number_card_name": "Completed Exams"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Examination Officer"
+  },
+  {
+   "role": "Examination Administrator"
+  }
+ ],
+ "sequence_id": 5.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Examinations",
+   "link_to": "Examination",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Exam Schedule",
+   "link_to": "Exam Schedule",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Exam Candidates",
+   "link_to": "Exam Candidate",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Check Eligibility",
+   "link_to": "Attendance Summary",
+   "stats_filter": "{\"eligible_for_exam\": 0}",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Exam Attendance",
+   "link_to": "Exam Candidate",
+   "stats_filter": "{\"attendance_status\": \"Present\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Exam Results",
+   "link_to": "Exam Result",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Grade Upload",
+   "link_to": "Exam Result",
+   "stats_filter": "{\"status\": \"Draft\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Result Approval",
+   "link_to": "Exam Result",
+   "stats_filter": "{\"status\": \"Draft\"}",
+   "type": "DocType"
+  }
+ ],
+ "title": "Examinations"
+}

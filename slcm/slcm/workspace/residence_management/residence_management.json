@@ -1,0 +1,85 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"header_rooms\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Room Management</span>\", \"col\": 12}}, {\"id\": \"shortcut_rooms\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Room Allocation\", \"col\": 3}}, {\"id\": \"shortcut_rooms_list\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rooms\", \"col\": 3}}, {\"id\": \"shortcut_biometric\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Biometric Access\", \"col\": 3}}, {\"id\": \"header_leave\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Leave & Outpass</span>\", \"col\": 12}}, {\"id\": \"shortcut_leave\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Leave Requests\", \"col\": 3}}, {\"id\": \"shortcut_outpass\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Outpass Requests\", \"col\": 3}}, {\"id\": \"header_attendance\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Hostel Attendance</span>\", \"col\": 12}}, {\"id\": \"shortcut_hostel_attendance\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Hostel Attendance\", \"col\": 3}}, {\"id\": \"shortcut_helpdesk\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Residence Helpdesk\", \"col\": 3}}]",
+ "creation": "2025-01-01 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "home",
+ "idx": 0,
+ "indicator_color": "orange",
+ "is_hidden": 0,
+ "label": "Residence Management",
+ "links": [],
+ "modified": "2026-01-02 09:07:23.384513",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "Residence Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Hostel Administrator"
+  },
+  {
+   "role": "Residence Officer"
+  }
+ ],
+ "sequence_id": 8.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Room Allocation",
+   "link_to": "Student Master",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Rooms",
+   "link_to": "Room",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Biometric Access",
+   "link_to": "Student RFID Card",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Leave Requests",
+   "link_to": "Student Leave Applications",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Outpass Requests",
+   "link_to": "Student Leave Applications",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Hostel Attendance",
+   "link_to": "Attendance Log",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Residence Management"
+}

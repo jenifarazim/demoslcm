@@ -1,0 +1,85 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"header_master\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Student Master</span>\", \"col\": 12}}, {\"id\": \"shortcut_student_master\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Student Master\", \"col\": 3}}, {\"id\": \"shortcut_registration\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Student Registration\", \"col\": 3}}, {\"id\": \"shortcut_enrollment\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Term Enrollment\", \"col\": 3}}, {\"id\": \"header_credit\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Credit Database (ACDC)</span>\", \"col\": 12}}, {\"id\": \"shortcut_credit_ledger\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Academic Credit Ledger\", \"col\": 3}}, {\"id\": \"shortcut_term_summary\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Term Summary\", \"col\": 3}}, {\"id\": \"shortcut_cgpa\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"CGPA Reports\", \"col\": 3}}, {\"id\": \"header_certification\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Certification</span>\", \"col\": 12}}, {\"id\": \"shortcut_transcript\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Transcripts\", \"col\": 3}}, {\"id\": \"shortcut_verification\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Verification Requests\", \"col\": 3}}, {\"id\": \"shortcut_degree\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Degree Certificates\", \"col\": 3}}]",
+ "creation": "2025-01-01 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "file-text",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Academic Administration",
+ "links": [],
+ "modified": "2026-01-02 09:02:39.062522",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "Academic Administration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Registrar"
+  },
+  {
+   "role": "Academic Administrator"
+  }
+ ],
+ "sequence_id": 4.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Student Master",
+   "link_to": "Student Master",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Student Registration",
+   "link_to": "Student Registration",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Term Enrollment",
+   "link_to": "Student Enrollment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Academic Credit Ledger",
+   "link_to": "Academic Credit Ledger",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Term Summary",
+   "link_to": "Student Term Summary",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "CGPA Reports",
+   "link_to": "Student Term Summary",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Academic Administration"
+}

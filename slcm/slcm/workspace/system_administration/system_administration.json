@@ -1,0 +1,61 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"header_users\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">User Management</span>\", \"col\": 12}}, {\"id\": \"shortcut_users\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Users\", \"col\": 3}}, {\"id\": \"shortcut_roles\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Roles\", \"col\": 3}}, {\"id\": \"shortcut_permissions\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Permissions\", \"col\": 3}}, {\"id\": \"header_integrations\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Integrations</span>\", \"col\": 12}}, {\"id\": \"shortcut_sso\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SSO Settings\", \"col\": 3}}, {\"id\": \"shortcut_email\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Email Settings\", \"col\": 3}}, {\"id\": \"shortcut_sms\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SMS Settings\", \"col\": 3}}, {\"id\": \"header_api\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">API & External Systems</span>\", \"col\": 12}}, {\"id\": \"shortcut_lms\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"LMS Integration\", \"col\": 3}}, {\"id\": \"shortcut_biometric\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Biometric Integration\", \"col\": 3}}, {\"id\": \"shortcut_payment\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Payment Gateway\", \"col\": 3}}, {\"id\": \"shortcut_workflow\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Workflow Configuration\", \"col\": 3}}]",
+ "creation": "2025-01-01 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "settings",
+ "idx": 0,
+ "indicator_color": "grey",
+ "is_hidden": 0,
+ "label": "System Administration",
+ "links": [],
+ "modified": "2026-01-02 09:08:50.702213",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "System Administration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 10.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Users",
+   "link_to": "User",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Roles",
+   "link_to": "Role",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Permissions",
+   "link_to": "Custom DocPerm",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "System Administration"
+}

@@ -1,0 +1,180 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "RES-.YYYY.-.#####",
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_exam_info",
+  "examination",
+  "exam_name",
+  "course_offering",
+  "course",
+  "column_break_1",
+  "exam_date",
+  "total_marks",
+  "passing_marks",
+  "section_results",
+  "results_table",
+  "section_summary",
+  "total_students",
+  "students_passed",
+  "students_failed",
+  "pass_percentage",
+  "section_status",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_exam_info",
+   "fieldtype": "Section Break",
+   "label": "Exam Information"
+  },
+  {
+   "fieldname": "examination",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Examination",
+   "options": "Examination",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "examination.exam_name",
+   "fieldname": "exam_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Exam Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "course_offering",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Course Offering",
+   "options": "Course Offering",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "course_offering.course_title",
+   "fieldname": "course",
+   "fieldtype": "Link",
+   "label": "Course",
+   "options": "Course",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "examination.exam_date",
+   "fieldname": "exam_date",
+   "fieldtype": "Date",
+   "label": "Exam Date",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "examination.total_marks",
+   "fieldname": "total_marks",
+   "fieldtype": "Int",
+   "label": "Total Marks",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "examination.passing_marks",
+   "fieldname": "passing_marks",
+   "fieldtype": "Int",
+   "label": "Passing Marks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_results",
+   "fieldtype": "Section Break",
+   "label": "Student Results"
+  },
+  {
+   "fieldname": "results_table",
+   "fieldtype": "Table",
+   "label": "Results",
+   "options": "Exam Result Item"
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Summary Statistics"
+  },
+  {
+   "fieldname": "total_students",
+   "fieldtype": "Int",
+   "label": "Total Students",
+   "read_only": 1
+  },
+  {
+   "fieldname": "students_passed",
+   "fieldtype": "Int",
+   "label": "Students Passed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "students_failed",
+   "fieldtype": "Int",
+   "label": "Students Failed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pass_percentage",
+   "fieldtype": "Percent",
+   "label": "Pass Percentage",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_status",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nDraft\nPublished",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "links": [],
+ "modified": "2025-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SLCM",
+ "name": "Exam Result",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
+
+
